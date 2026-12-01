@@ -1,0 +1,24 @@
+name: bloc_freezed
+description: "Урок «Работа с BLoC и Freezed»: события и состояния как sealed-классы Freezed, pattern matching в UI."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.1
+  freezed_annotation: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.13
+  freezed: ^3.0.0
+
+flutter:
+  uses-material-design: true

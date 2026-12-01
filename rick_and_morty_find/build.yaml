@@ -1,0 +1,7 @@
+targets:
+  $default:
+    builders:
+      json_serializable:
+        options:
+          # вложенные объекты (Address) тоже превращаются в Map при toJson()
+          explicit_to_json: true
